@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aliosha Battaglini — l'AI cucita sul tuo lavoro</title>
+<meta name="description" content="Consulente AI di provincia: ti dico in 15 minuti, gratis, se l'intelligenza artificiale ti toglie lavoro di mezzo o fa partire il tuo progetto." />
+<meta name="robots" content="noindex, follow" />
+<link rel="canonical" href="https://aiosha.it/" />
+<meta property="og:title" content="L'AI fa per te? 15 minuti con Aliosha, gratis" />
+<meta property="og:description" content="Ti dico se l'intelligenza artificiale ti toglie lavoro di mezzo o fa partire il progetto nel cassetto. 9 domande, poi 15 minuti insieme." />
+<meta property="og:image" content="https://aiosha.it/images/aliosha-foto.jpg" />
+<meta property="og:url" content="https://aiosha.it/aliosha/" />
+<link rel="icon" type="image/png" href="../images/uccello.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet" />
+<style>
+:root{--ciano:#00A8E8;--oro:#F5A623;--oro-d:#d4911f;--bg:#070A10;--card:#10151f;--line:rgba(255,255,255,.09);--g200:#e5e9f0;--g300:#c2cad6;--g400:#8b95a7;--font:'Plus Jakarta Sans',system-ui,sans-serif;--mono:'JetBrains Mono',monospace}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);background:var(--bg);color:var(--g300);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;width:620px;height:620px;left:-240px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(0,168,232,.32),transparent 68%);pointer-events:none}
+.wrap{max-width:560px;margin:0 auto;padding:22px 18px 48px;position:relative}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.05rem;color:#fff;text-decoration:none}
+.logo img{height:24px}.logo .o{color:var(--ciano)}
+.hero{display:flex;align-items:center;gap:16px;margin-top:26px}
+.hero img{width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:center 20%;border:3px solid rgba(0,168,232,.55);flex:0 0 auto}
+.hero .who{font-size:.95rem;color:var(--g400)}
+.hero .who b{display:block;color:#fff;font-size:1.15rem;font-weight:800;letter-spacing:-.3px}
+h1{font-size:clamp(27px,6.6vw,38px);line-height:1.1;font-weight:800;color:#fff;letter-spacing:-.8px;margin:22px 0 10px}
+h1 .hl{color:#ffc861}
+.lead{font-size:1.02rem;margin-bottom:22px}
+.lead b{color:#fff}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:800;font-size:1.12rem;padding:17px 18px;border-radius:14px;text-decoration:none;color:#1a1205;
+  background:linear-gradient(135deg,var(--oro),var(--oro-d));box-shadow:0 14px 34px -8px rgba(245,166,35,.5),0 0 0 0 rgba(245,166,35,.45);animation:pulse 2.8s infinite}
+@keyframes pulse{70%{box-shadow:0 14px 34px -8px rgba(245,166,35,.5),0 0 0 18px rgba(245,166,35,0)}100%{box-shadow:0 14px 34px -8px rgba(245,166,35,.5),0 0 0 0 rgba(245,166,35,0)}}
+.sotto{text-align:center;font-size:.85rem;color:var(--g400);margin-top:10px}
+.kick{font-family:var(--mono);font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ciano);margin:34px 0 12px}
+.pr{display:flex;flex-direction:column;gap:10px}
+.p{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px}
+.p .n{flex:0 0 32px;height:32px;border-radius:9px;background:rgba(0,168,232,.14);color:var(--ciano);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:600;font-size:.85rem}
+.p b{display:block;color:#fff;font-size:1rem;margin-bottom:2px}
+.p span{font-size:.92rem;color:var(--g400)}
+.prova{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:4px}
+.prova div{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+.prova b{display:block;color:#ffc861;font-size:1.35rem;font-weight:800;letter-spacing:-.5px}
+.prova span{font-size:.78rem;color:var(--g400);line-height:1.25;display:block}
+.video{margin-top:10px;border-radius:14px;overflow:hidden;border:1.5px solid var(--line);aspect-ratio:16/9;background:#000}
+.video iframe{width:100%;height:100%;border:0;display:block}
+.wa{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;padding:13px;border-radius:14px;border:1.5px solid rgba(37,211,102,.45);color:#fff;text-decoration:none;font-weight:700;background:rgba(37,211,102,.08)}
+.fine{margin-top:28px;text-align:center;font-size:.85rem;color:var(--g400)}
+.fine a{color:var(--ciano);text-decoration:none}
+</style>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6GNKJZJY1V');
+(function(){function l(){if(window.__aioTrk)return;window.__aioTrk=1;var g=document.createElement('script');g.async=1;g.src='https://www.googletagmanager.com/gtag/js?id=G-6GNKJZJY1V';document.head.appendChild(g);}
+window.addEventListener('load',function(){('requestIdleCallback' in window)?requestIdleCallback(l,{timeout:3000}):setTimeout(l,800);});
+['scroll','click','keydown','touchstart'].forEach(function(e){window.addEventListener(e,l,{once:true,passive:true});});})();</script>
+</head>
+<body>
+<div class="wrap">
+  <a class="logo" href="https://aiosha.it/"><img src="../images/uccello.png" alt="">AI Osha<span class="o">.</span></a>
+
+  <div class="hero">
+    <img src="../images/aliosha-foto.jpg" alt="Aliosha Battaglini">
+    <div class="who"><b>Aliosha Battaglini</b>Consulente AI a Pescia. Entro nelle botteghe, negli studi, nei cantieri: l'intelligenza artificiale cucita sul lavoro vero.</div>
+  </div>
+
+  <h1>L'AI ti toglie lavoro di mezzo?<br>O fa partire <span class="hl">il progetto nel cassetto</span>?</h1>
+  <p class="lead">Non lo so finché non vedo come lavori. Per questo i primi <b>15 minuti sono gratis</b>: rispondi a 9 domande, poi ci parliamo e ti dico se l'AI fa per te, dove ti fa risparmiare tempo e da dove iniziare. Se non fa per te, te lo dico lo stesso.</p>
+
+  <a class="btn" id="cta" href="../parliamone/?src=social">Scopri se l'AI fa per te →</a>
+  <div class="sotto">2 minuti di domande · 15 minuti con me · nessun impegno</div>
+
+  <div class="kick">Cosa ti porti via</div>
+  <div class="pr">
+    <div class="p"><div class="n">01</div><div><b>Le ore che ti tornano</b><span>Preventivi, mail, documenti e grafiche in dieci minuti invece che in una serata.</span></div></div>
+    <div class="p"><div class="n">02</div><div><b>Un'AI che sa chi sei</b><span>Un file di contesto che ti porti su ChatGPT, Claude o Gemini: non ti rispieghi mai più.</span></div></div>
+    <div class="p"><div class="n">03</div><div><b>Il progetto che parte</b><span>Il sito, il libro, l'app, la seconda attività: lo facciamo insieme, non te lo spiego.</span></div></div>
+  </div>
+
+  <div class="kick">Fatti, non promesse</div>
+  <div class="prova">
+    <div><b>14</b><span>libri pubblicati con l'AI</span></div>
+    <div><b>1 in 2</b><span>un grande evento gestito in due persone</span></div>
+    <div><b>2ª ed.</b><span>corso AI in aula a Pescia</span></div>
+  </div>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/AQbEDyifQjo" title="Grafiche con l'AI tutte uguali? Così dai a ChatGPT il tuo stile" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+
+  <a class="wa" id="wa" href="https://wa.me/393313883929?text=Ciao%20Aliosha%2C%20vorrei%20capire%20se%20l%27AI%20fa%20per%20me" target="_blank" rel="noopener">💬 Preferisci scrivermi? WhatsApp 331 388 3929</a>
+
+  <p class="fine">Vuoi vedere tutto? <a href="https://aiosha.it/">Il sito completo, con i servizi e i prezzi</a>.</p>
+</div>
+<script>
+document.getElementById('cta').addEventListener('click',function(){try{gtag('event','cta_parliamone',{fonte:'landing-social'});}catch(e){}});
+document.getElementById('wa').addEventListener('click',function(){try{gtag('event','whatsapp_click',{fonte:'landing-social'});}catch(e){}});
+</script>
+</body>
+</html>
